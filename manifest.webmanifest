@@ -1,7 +1,7 @@
 {
-  "name": "Achilles Rehab",
-  "short_name": "Achilles Rehab",
-  "description": "12-week Bilateral Achilles Rehab Program with session logging and a 30-second hold timer.",
+  "name": "Fitness & Rehab",
+  "short_name": "Fitness & Rehab",
+  "description": "Fitness & Rehab program with weekly training, the 12-week Achilles protocol, session logging, and timers.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
