@@ -1,4 +1,4 @@
-const CACHE = "achilles-rehab-v8";
+const CACHE = "achilles-rehab-v9";
 const PRECACHE = ["./", "./index.html", "./manifest.webmanifest", "./apple-touch-icon.png", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (event) => {
